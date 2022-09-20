@@ -2,7 +2,7 @@ Welcome to the InitiationProgrammationC wiki!
 
 # Programmer en langage C
 
-## CREATION D'UN PROGRAMME EN LANGAGE C
+## Création d'un programme en langage C
 
 La manière de développer et d'utiliser un programme en langage C dépend naturellement de l'"environnement de programmation"
 dans lequel vous travaillez. Nous vous fournissons ici quelques indications générales (s'appliquant à n'importe quel environnement)
